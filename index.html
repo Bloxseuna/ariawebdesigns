@@ -14,7 +14,16 @@
     <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
     <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
   </div>
-  <div class="holiday-tree" aria-hidden="true"><span>🎄</span></div>
+  <div class="holiday-tree" aria-hidden="true">
+    <div class="tree-3d">
+      <span class="tree-star">✦</span>
+      <span class="tree-tier tree-tier-top"><i></i><b class="tree-bauble bauble-a"></b><b class="tree-bauble bauble-b"></b></span>
+      <span class="tree-tier tree-tier-middle"><i></i><b class="tree-bauble bauble-c"></b><b class="tree-bauble bauble-d"></b></span>
+      <span class="tree-tier tree-tier-bottom"><i></i><b class="tree-bauble bauble-e"></b><b class="tree-bauble bauble-f"></b></span>
+      <span class="tree-trunk"></span>
+      <span class="tree-ground"></span>
+    </div>
+  </div>
   <div class="cube-field" aria-hidden="true">
     <div class="cube cube-one"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="cube cube-two"><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -84,29 +93,30 @@
           <div class="price-top"><span class="plan-index">01</span><span class="plan-label">A focused first step</span></div>
           <h3>One-page website</h3>
           <p class="plan-description">One straightforward page, built from your text, images and the details you provide.</p>
-          <p class="price">R800 <span>once-off</span></p>
+          <p class="price">R600 <span>once-off</span></p>
           <ul class="feature-list">
-            <li>One mobile-friendly page with up to five sections</li>
+            <li>One responsive page for phone, tablet and desktop</li>
+            <li>Up to five agreed content sections</li>
             <li>Services, about, gallery or contact details</li>
             <li>WhatsApp click-to-chat link</li>
             <li>One revision round and Netlify publishing help</li>
           </ul>
-          <button class="btn btn-outline full-width select-pkg" data-pkg="Starter 1-Page Site (R800)">Choose one-page</button>
+          <button class="btn btn-outline full-width select-pkg" data-pkg="Starter 1-Page Site (R600)">Choose one-page</button>
         </article>
 
         <article class="price-card price-card-featured">
           <div class="price-top"><span class="plan-index">02</span><span class="plan-label">Room to grow</span></div>
           <h3>Small business site</h3>
           <p class="plan-description">A tidy, small business website using a shared design across a few simple pages.</p>
-          <p class="price">R2,000 <span>once-off</span></p>
+          <p class="price">R1,600 <span>once-off</span></p>
           <ul class="feature-list">
-            <li>Up to three mobile-friendly pages</li>
+            <li>Up to three responsive pages for phone, tablet and desktop</li>
             <li>WhatsApp contact and map links</li>
             <li>Simple enquiry form that opens WhatsApp (no booking backend)</li>
             <li>Basic page titles and descriptions</li>
             <li>Two revision rounds and Netlify publishing help</li>
           </ul>
-          <button class="btn btn-dark full-width select-pkg" data-pkg="Business Pro Site (R2,000)">Choose business site</button>
+          <button class="btn btn-dark full-width select-pkg" data-pkg="Business Pro Site (R1,600)">Choose business site</button>
         </article>
 
       </div>
@@ -170,17 +180,17 @@
           <div class="form-row">
             <label for="packageDropdownButton">What can I help with?</label>
             <div class="select-wrap">
-              <input type="hidden" id="packageSelect" name="package" value="Business Pro Site (R2,000)" />
+              <input type="hidden" id="packageSelect" name="package" value="Business Pro Site (R1,600)" />
               <button id="packageDropdownButton" class="select-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="packageOptions">
-                <span id="packageDropdownLabel">Small business site — R2,000</span>
+                <span id="packageDropdownLabel">Small business site — R1,600</span>
                 <span class="dropdown-chevron" aria-hidden="true">⌄</span>
               </button>
               <div id="packageOptions" class="dropdown-menu" role="listbox" aria-label="Choose a service" hidden>
-                <div class="dropdown-option" role="option" tabindex="-1" aria-selected="false" data-value="Starter 1-Page Site (R800)" data-label="One-page website — R800">
-                  <span class="option-label">One-page website</span><span class="option-price">R800</span>
+                <div class="dropdown-option" role="option" tabindex="-1" aria-selected="false" data-value="Starter 1-Page Site (R600)" data-label="One-page website — R600">
+                  <span class="option-label">One-page website</span><span class="option-price">R600</span>
                 </div>
-                <div class="dropdown-option" role="option" tabindex="-1" aria-selected="true" data-value="Business Pro Site (R2,000)" data-label="Small business site — R2,000">
-                  <span class="option-label">Small business site</span><span class="option-price">R2,000</span>
+                <div class="dropdown-option" role="option" tabindex="-1" aria-selected="true" data-value="Business Pro Site (R1,600)" data-label="Small business site — R1,600">
+                  <span class="option-label">Small business site</span><span class="option-price">R1,600</span>
                 </div>
                 <div class="dropdown-option" role="option" tabindex="-1" aria-selected="false" data-value="Website redesign or upgrade" data-label="Website redesign or upgrade">
                   <span class="option-label">Website redesign or upgrade</span>

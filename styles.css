@@ -176,14 +176,138 @@ body.seasonal-on .snowfall {
 
 body.seasonal-on .holiday-tree {
   position: fixed;
-  z-index: 3;
-  right: 20px;
-  bottom: 17px;
+  z-index: 0;
+  top: 50%;
+  left: 50%;
   display: block;
-  font-size: 40px;
-  line-height: 1;
-  filter: drop-shadow(0 3px 8px rgba(27, 45, 54, 0.18));
+  width: 0;
+  height: 0;
+  perspective: 900px;
+  opacity: 0.24;
   pointer-events: none;
+  animation: tree-float 7s ease-in-out infinite;
+}
+
+.tree-3d {
+  --tree-scale: 0.48;
+  position: absolute;
+  top: -145px;
+  left: -68px;
+  width: 136px;
+  height: 290px;
+  transform-style: preserve-3d;
+  animation: tree-rotate 26s linear infinite;
+}
+
+.tree-tier {
+  position: absolute;
+  left: 50%;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  transform: translateX(-50%) translateZ(var(--tier-depth));
+  transform-style: preserve-3d;
+  background: linear-gradient(90deg, #568661 0%, #437651 48%, #315e42 50%, #294e38 100%);
+}
+
+.tree-tier-top {
+  --tier-width: 62px;
+  --tier-height: 70px;
+  --tier-depth: 22px;
+  --bauble-depth: 2px;
+  top: 44px;
+  width: var(--tier-width);
+  height: var(--tier-height);
+}
+
+.tree-tier-middle {
+  --tier-width: 98px;
+  --tier-height: 84px;
+  --tier-depth: 11px;
+  --bauble-depth: 2px;
+  top: 92px;
+  width: var(--tier-width);
+  height: var(--tier-height);
+}
+
+.tree-tier-bottom {
+  --tier-width: 136px;
+  --tier-height: 102px;
+  --tier-depth: 0px;
+  --bauble-depth: 2px;
+  top: 151px;
+  width: var(--tier-width);
+  height: var(--tier-height);
+}
+
+.tree-tier > i {
+  position: absolute;
+  inset: 0 0 0 50%;
+  background: linear-gradient(90deg, rgba(20, 54, 35, 0.04), rgba(17, 47, 31, 0.34));
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+}
+
+.tree-bauble {
+  position: absolute;
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  border: 1px solid rgba(255, 246, 202, 0.8);
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #fff2bd 0, #eac765 45%, #bf873c 100%);
+  box-shadow: 0 0 8px rgba(246, 210, 117, 0.36);
+  transform: translateZ(var(--bauble-depth));
+}
+
+.bauble-a { top: 39%; left: 56%; }
+.bauble-b { top: 70%; left: 37%; }
+.bauble-c { top: 38%; left: 62%; }
+.bauble-d { top: 69%; left: 32%; }
+.bauble-e { top: 34%; left: 68%; }
+.bauble-f { top: 65%; left: 27%; }
+
+.tree-star {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  left: 50%;
+  color: #efcf6a;
+  font-size: 25px;
+  line-height: 1;
+  text-shadow: 0 0 14px rgba(245, 207, 106, 0.7);
+  transform: translateX(-50%) translateZ(8px);
+}
+
+.tree-trunk {
+  position: absolute;
+  top: 238px;
+  left: 50%;
+  width: 24px;
+  height: 35px;
+  border: 1px solid rgba(80, 52, 31, 0.3);
+  border-radius: 2px;
+  background: linear-gradient(90deg, #98673f 0%, #765034 50%, #5f402d 51%, #815839 100%);
+  transform: translateX(-50%) rotateY(35deg);
+}
+
+.tree-ground {
+  position: absolute;
+  top: 270px;
+  left: 50%;
+  width: 100px;
+  height: 20px;
+  border: 1px solid rgba(239, 207, 106, 0.7);
+  border-radius: 50%;
+  background: rgba(222, 202, 142, 0.18);
+  transform: translateX(-50%) rotateX(68deg);
+}
+
+@keyframes tree-float {
+  0%, 100% { transform: translate(-50%, -51%); }
+  50% { transform: translate(-50%, -49%); }
+}
+
+@keyframes tree-rotate {
+  0%, 100% { transform: rotateX(-5deg) rotateY(-12deg) scale(var(--tree-scale)); }
+  50% { transform: rotateX(-5deg) rotateY(12deg) scale(var(--tree-scale)); }
 }
 
 .cube-field {
@@ -1309,6 +1433,10 @@ footer p,
 
   .nav-actions {
     gap: 8px;
+  }
+
+  .tree-3d {
+    --tree-scale: 0.38;
   }
 
   .nav-actions .btn {

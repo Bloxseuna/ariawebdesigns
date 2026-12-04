@@ -75,8 +75,8 @@ primaryNav.querySelectorAll("a").forEach((link) => {
 });
 
 const packageOptions = {
-  "Starter 1-Page Site": "Starter 1-Page Site (R800)",
-  "Business Pro Site": "Business Pro Site (R2,000)"
+  "Starter 1-Page Site": "Starter 1-Page Site (R600)",
+  "Business Pro Site": "Business Pro Site (R1,600)"
 };
 
 const packageValue = document.getElementById("packageSelect");
