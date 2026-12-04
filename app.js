@@ -3,16 +3,16 @@ const WHATSAPP_NUMBER = "27731598126";
 
 const demoDetails = {
   barber: {
-    title: "A website that gets local customers through the door",
-    body: "Show off your services and prices, share a few photos, make it easy to find you, and give customers a direct way to book through WhatsApp."
+    title: "A site concept for a local salon or barber",
+    body: "A simple service and price menu, opening hours, location details and a WhatsApp contact link give customers the basics in one place."
   },
   tutor: {
-    title: "A welcoming home for your classes",
-    body: "Introduce your subjects, explain how sessions work, share your timetable, and make it simple for parents or students to get in touch."
+    title: "A clear home for a tutor or learning centre",
+    body: "List subjects and grade levels, explain lesson formats, show class times and give parents or students a straightforward way to enquire."
   },
   event: {
-    title: "An event page with all the key details",
-    body: "Share the date, venue, directions and RSVP information in one place, so guests know where to go and how to get in touch."
+    title: "An event page with the details up front",
+    body: "Put the date, venue, directions, schedule and RSVP information together so guests can quickly find what they need."
   }
 };
 

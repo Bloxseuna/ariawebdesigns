@@ -852,8 +852,8 @@ h2 em {
 .work-card {
   position: relative;
   display: flex;
-  min-height: 274px;
-  padding: 21px;
+  min-height: 372px;
+  padding: 19px;
   overflow: hidden;
   flex-direction: column;
   align-items: stretch;
@@ -888,30 +888,112 @@ h2 em {
   letter-spacing: 0.11em;
 }
 
-.work-symbol {
-  position: absolute;
-  top: 39px;
-  right: 25px;
-  font-size: 2.9rem;
-  line-height: 1;
-  opacity: 0.66;
+.example-preview {
+  display: flex;
+  min-height: 270px;
+  margin: 15px 0 13px;
+  padding: 14px;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid rgba(47, 54, 43, 0.13);
+  background: #f7f4e9;
+  box-shadow: 0 8px 18px rgba(48, 47, 38, 0.1);
+  color: #2c382e;
+  text-align: left;
 }
 
-.work-tutor .work-symbol {
+.work-tutor .example-preview {
+  border-radius: 9px;
+  background: #f8f2e9;
+  color: #49372e;
+}
+
+.work-event .example-preview {
+  background: #fbf0e7;
+  color: #4a3027;
+}
+
+.example-site-head {
+  display: flex;
+  width: 100%;
+  padding-bottom: 10px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  border-bottom: 1px solid currentColor;
+}
+
+.example-site-head strong {
   font-family: Georgia, serif;
-  font-size: 4rem;
-  transform: rotate(-20deg);
+  font-size: 0.76rem;
+  letter-spacing: -0.02em;
 }
 
-.work-title {
-  margin: auto 0;
-  font-size: 2.15rem;
+.example-site-head > span {
+  font-size: 0.42rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+
+.example-kicker {
+  margin-top: 17px;
+  font-size: 0.46rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+}
+
+.example-headline {
+  margin: 9px 0 15px;
+  font-family: Georgia, serif;
+  font-size: clamp(1.7rem, 2.35vw, 2.25rem);
+  letter-spacing: -0.06em;
   line-height: 0.98;
+}
+
+.example-info {
+  display: grid;
+  width: 100%;
+  margin-top: auto;
+  gap: 5px;
+}
+
+.example-info > span {
+  display: flex;
+  padding-top: 5px;
+  justify-content: space-between;
+  gap: 7px;
+  border-top: 1px solid rgba(47, 54, 43, 0.2);
+  font-size: 0.48rem;
+  letter-spacing: 0.05em;
+}
+
+.example-info b {
+  font-size: 0.47rem;
+  font-weight: 700;
+}
+
+.example-cta {
+  margin-top: 11px;
+  padding: 7px 9px;
+  background: #405c48;
+  color: #fffaf1;
+  font-size: 0.47rem;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+}
+
+.work-tutor .example-cta {
+  background: #775340;
+}
+
+.work-event .example-cta {
+  background: #9c4d34;
 }
 
 .work-bottom {
   display: flex;
-  padding-top: 13px;
+  padding-top: 10px;
   justify-content: space-between;
   align-items: center;
   border-top: 1px solid currentColor;
@@ -938,34 +1020,6 @@ h2 em {
   max-width: 310px;
   color: var(--muted);
   font-size: 0.88rem;
-}
-
-.contact-whatsapp {
-  display: inline-flex;
-  margin-top: 21px;
-  padding: 9px 12px;
-  align-items: center;
-  gap: 9px;
-  border: 1px solid var(--line);
-  color: var(--ink-soft);
-  font-size: 0.76rem;
-  text-decoration: none;
-  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
-}
-
-.contact-whatsapp strong {
-  color: var(--ink);
-  font-weight: 650;
-}
-
-.contact-whatsapp > span {
-  color: var(--accent);
-}
-
-.contact-whatsapp:hover {
-  border-color: var(--accent);
-  background: var(--card);
-  color: var(--ink);
 }
 
 .quote-box {
@@ -1405,7 +1459,15 @@ footer p,
   }
 
   .work-card {
-    min-height: 235px;
+    min-height: 355px;
+  }
+
+  .example-preview {
+    min-height: 260px;
+  }
+
+  .example-headline {
+    font-size: clamp(2rem, 9vw, 2.6rem);
   }
 
   .contact-section {
