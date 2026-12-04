@@ -1,5 +1,5 @@
-// Replace with your South African WhatsApp number in international format (no + or leading 0).
-const WHATSAPP_NUMBER = "0731598126";
+// South African number in international format for wa.me (local 0 replaced by 27).
+const WHATSAPP_NUMBER = "27731598126";
 
 const demoDetails = {
   barber: {

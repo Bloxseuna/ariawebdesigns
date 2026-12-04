@@ -11,6 +11,8 @@ Static website for Aria Studio. No build command, packages, or server-side envir
 
 The WhatsApp contact number and Yoco payment page URL are configured in `app.js` and `index.html`. The Yoco link opens Yoco-hosted checkout; no payment credentials belong in this repository or in browser JavaScript.
 
+The listed website packages are limited to static pages and the features shown on the site. Customers provide their text and images; domains, paid assets, extra pages, and work beyond the included revisions are quoted separately.
+
 ## Security notes
 
 - The site is static and does not receive or store payment-card details.

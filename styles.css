@@ -940,6 +940,34 @@ h2 em {
   font-size: 0.88rem;
 }
 
+.contact-whatsapp {
+  display: inline-flex;
+  margin-top: 21px;
+  padding: 9px 12px;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-whatsapp strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.contact-whatsapp > span {
+  color: var(--accent);
+}
+
+.contact-whatsapp:hover {
+  border-color: var(--accent);
+  background: var(--card);
+  color: var(--ink);
+}
+
 .quote-box {
   padding: 27px 30px;
   border: 1px solid var(--line);
